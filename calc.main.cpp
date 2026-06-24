@@ -4,6 +4,7 @@
 int main()
 {
     int64_t a, b;
+    std::cout<<"Введите пример\n";
     char operation;
     std::cin >> a >> operation >> b;
 
@@ -16,7 +17,6 @@ int main()
     {
         result = a - b;
     }
-
     else if (operation == '*')
     {
         result = a * b;
